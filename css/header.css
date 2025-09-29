@@ -1,0 +1,33 @@
+.header-wrapper {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heade-alarm {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    color: #Fff;
+    border-radius: 100px;
+    width: 100px;
+    height: 100px;
+
+}
+.text{
+ 
+}
+.box{
+ 
+    width: 104;
+height: 104;
+top: 341px;
+left: 373px;
+
+}
+
+
+
